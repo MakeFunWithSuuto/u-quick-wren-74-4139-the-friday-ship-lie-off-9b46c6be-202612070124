@@ -1,0 +1,6 @@
+{
+ "entry": "Friday's fine, we can roll back. I trust whoever wrote the rollback script. Smart guy. Me. Last Friday. 4:55.",
+ "chars": 109,
+ "bytes": 109,
+ "program": "main.ts writes the line to /output/entry.txt"
+}
