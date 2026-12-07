@@ -6,4 +6,4 @@
 
 `main.ts` writes one line to `/output/entry.txt`:
 
-> Friday's fine, we can roll back. I trust whoever wrote the rollback script. Smart guy. Me. Last Friday. 4:55.
+> Safer to ship Friday while it's fresh in my head. By Monday I'll have no idea how it works, and that's when it gets dangerous.
